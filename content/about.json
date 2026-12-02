@@ -1,0 +1,90 @@
+{
+  "sections": [
+    {
+      "id": "intro",
+      "paragraphs": [
+        {
+          "type": "lead",
+          "text": "I love learning, the kind that starts with a question, pulls you down a rabbit hole, and ends with you building something you never planned to."
+        },
+        {
+          "type": "text",
+          "text": "That curiosity is what led me to product design, and four years in, it's what keeps me here. I'm drawn to how systems work products, technology, the way people behave inside them. Lately that focus has landed on AI and how intelligent tools can reduce friction and make complex things feel genuinely human."
+        },
+        {
+          "type": "rich",
+          "parts": [
+            "When I'm not designing, I'm out chasing the perfect shot with my camera, deep in a game of ",
+            {
+              "text": "chess",
+              "href": "https://www.chess.com/"
+            },
+            " or an ",
+            {
+              "text": "FPS match",
+              "href": "https://www.callofduty.com/"
+            },
+            ", listening to ",
+            {
+              "text": "music",
+              "href": "https://open.spotify.com/track/4VI7berVSzuaBt1BGrBksC?si=25714a0fe870455b"
+            },
+            " or a ",
+            {
+              "text": "good podcast",
+              "href": "https://open.spotify.com/show/7tkq6MmvdFMv1AyXpAjYXL?si=5e0902a18340433a"
+            },
+            ", or showing up for my community of women on ",
+            {
+              "text": "She Flourishes",
+              "href": "https://www.tiktok.com/@she.flourishes"
+            },
+            " where I write about faith, finances, and building a life you're actually proud of."
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Let's Talk",
+          "href": "https://cal.com/chiamaka-emmanuel"
+        },
+        {
+          "label": "Download Resume",
+          "href": "https://drive.google.com/file/d/1b0zsM9vH5evVgEHx4s1qhTxM9ObaHmkp/view",
+          "note": "live About page points to a dead Drive file; replaced with your resume link"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "heading": "Through my lens",
+      "photos": [
+        "assets/about/01-view-from-car.png",
+        "assets/about/02-sunset-palms.png",
+        "assets/about/03-ferris-wheel.png",
+        "assets/about/04-palm-lined-road.png"
+      ]
+    },
+    {
+      "id": "templates",
+      "heading": "TEMPLATES CREATED",
+      "items": [
+        {
+          "title": "Bento Grid Layouts",
+          "description": "55 bento grid layout templates",
+          "href": "https://www.figma.com/community/file/1612957273288830309/bento-grid-layout-templates"
+        },
+        {
+          "title": "SaaS Dashboard UI Kit",
+          "description": "Component library for saas dashboard",
+          "href": "https://www.figma.com/community/file/1633880935746848529/saas-dashboard-ui-kit"
+        },
+        {
+          "title": "Testimonial Carousel",
+          "description": "Testimonial component",
+          "href": "https://www.figma.com/community/file/1582031630980876963/testimonial-carousel"
+        }
+      ]
+    }
+  ]
+}

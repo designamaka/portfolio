@@ -1,0 +1,47 @@
+[
+  {
+    "name": "UX Audit AI",
+    "description": "An AI design auditor that lives inside Figma. Select a frame, run it and get a full audit.",
+    "image": "assets/playground/ux-audit-ai.webp",
+    "alt": "UX Audit AI plugin showing an overall score of 74 out of 100, with tabs for copy, CTA, spacing and accessibility",
+    "live": "https://www.figma.com/community/plugin/1665076429840994540"
+  },
+  {
+    "name": "ChopBetter",
+    "description": "Building smarter meal planning and food budgeting with AI",
+    "image": "assets/chopbetter/cover.png",
+    "alt": "ChopBetter landing page on a laptop",
+    "live": "https://chopbetter.ng"
+  },
+  {
+    "name": "Ravo UI",
+    "description": "Ready-made components with motion built in. The early access waitlist is open.",
+    "image": "assets/playground/ravo-ui.png",
+    "alt": "Ravo UI waitlist page asking: ready to build beautiful, animated interfaces?",
+    "live": "https://ravo-ui.vercel.app"
+  },
+  {
+    "name": "Bento Grid Layouts",
+    "description": "55 bento grid layout templates",
+    "image": "gallery/bento-grid-layout-templates.webp",
+    "alt": "Bento grid layout templates preview",
+    "live": "https://www.figma.com/community/file/1612957273288830309/bento-grid-layout-templates",
+    "linkLabel": "Figma"
+  },
+  {
+    "name": "SaaS Dashboard UI Kit",
+    "description": "Component library for saas dashboard",
+    "image": "assets/playground/saas-dashboard-ui-kit.webp",
+    "alt": "SaaS Dashboard UI Kit cover: a fintech payroll dashboard with a sidebar, summary cards and a line chart",
+    "live": "https://www.figma.com/community/file/1633880935746848529/saas-dashboard-ui-kit",
+    "linkLabel": "Figma"
+  },
+  {
+    "name": "Testimonial Carousel",
+    "description": "Testimonial component",
+    "image": "assets/playground/testimonial-carousel.png",
+    "alt": "Testimonial Carousel template preview",
+    "live": "https://www.figma.com/community/file/1582031630980876963/testimonial-carousel",
+    "linkLabel": "Figma"
+  }
+]

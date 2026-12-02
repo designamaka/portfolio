@@ -1,0 +1,36 @@
+{
+  "name": "Chiamaka Emmanuel",
+  "role": "Product Designer",
+  "yearsExperience": 4,
+  "meta": {
+    "title": "Chiamaka Emmanuel | Product Designer",
+    "description": "Product designer with 4 years designing fintech, marketplace and AI products for web and mobile.",
+    "url": "https://chiamakaemmanuel.design"
+  },
+  "avatar": "assets/shared/pixel-avatar-favicon.png",
+  "links": {
+    "email": "emmanuelgoodness516@gmail.com",
+    "x": "https://x.com/TheAmaka_E",
+    "linkedin": "https://www.linkedin.com/in/chiamaka-emmanuel-1574b11bb/",
+    "dribbble": "https://dribbble.com/amaka_ux",
+    "booking": "https://cal.com/chiamaka-emmanuel",
+    "resume": "https://drive.google.com/file/d/1b0zsM9vH5evVgEHx4s1qhTxM9ObaHmkp/view"
+  },
+  "handles": {
+    "email": "emmanuelgoodness516@gmail.com",
+    "x": "@TheAmaka_E",
+    "linkedin": "/in/chiamaka-emmanuel-1574b11bb/",
+    "dribbble": "@amaka_ux"
+  },
+  "labels": {
+    "headerRole": "Designer",
+    "caseStudyBackTop": "Selected Work",
+    "caseStudyBackBottom": "Back",
+    "nextProject": {
+      "posthub": "Maketmasta",
+      "maketmasta": "Chopbetter",
+      "chopbetter": "Speedy",
+      "speedy": "Posthub"
+    }
+  }
+}

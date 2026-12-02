@@ -1,0 +1,697 @@
+{
+ "assets/about/01-view-from-car.png": {
+  "src": "/media/assets/about/01-view-from-car.webp",
+  "width": 1800,
+  "height": 2400
+ },
+ "assets/about/02-sunset-palms.png": {
+  "src": "/media/assets/about/02-sunset-palms.webp",
+  "width": 1800,
+  "height": 2400
+ },
+ "assets/about/03-ferris-wheel.png": {
+  "src": "/media/assets/about/03-ferris-wheel.webp",
+  "width": 1800,
+  "height": 2400
+ },
+ "assets/about/04-palm-lined-road.png": {
+  "src": "/media/assets/about/04-palm-lined-road.webp",
+  "width": 1800,
+  "height": 2400
+ },
+ "assets/chopbetter/02-chat-meal-plan-request.png": {
+  "src": "/media/assets/chopbetter/02-chat-meal-plan-request.webp",
+  "width": 2062,
+  "height": 976
+ },
+ "assets/chopbetter/03-people-tired-of-deciding.png": {
+  "src": "/media/assets/chopbetter/03-people-tired-of-deciding.webp",
+  "width": 1224,
+  "height": 597
+ },
+ "assets/chopbetter/04-setup-essentials.png": {
+  "src": "/media/assets/chopbetter/04-setup-essentials.webp",
+  "width": 2880,
+  "height": 2020
+ },
+ "assets/chopbetter/05-setup-food-preferences.png": {
+  "src": "/media/assets/chopbetter/05-setup-food-preferences.webp",
+  "width": 3016,
+  "height": 1718
+ },
+ "assets/chopbetter/06-setup-meal-plan.png": {
+  "src": "/media/assets/chopbetter/06-setup-meal-plan.webp",
+  "width": 3024,
+  "height": 1728
+ },
+ "assets/chopbetter/07-meal-plan-view.png": {
+  "src": "/media/assets/chopbetter/07-meal-plan-view.webp",
+  "width": 3024,
+  "height": 1724
+ },
+ "assets/chopbetter/08-prompt-box.png": {
+  "src": "/media/assets/chopbetter/08-prompt-box.webp",
+  "width": 3024,
+  "height": 1714
+ },
+ "assets/chopbetter/cover.png": {
+  "src": "/media/assets/chopbetter/cover.webp",
+  "width": 3000,
+  "height": 2000
+ },
+ "assets/chopbetter/mascot-left.png": {
+  "src": "/media/assets/chopbetter/mascot-left.webp",
+  "width": 780,
+  "height": 641
+ },
+ "assets/chopbetter/mascot-mid.png": {
+  "src": "/media/assets/chopbetter/mascot-mid.webp",
+  "width": 671,
+  "height": 707
+ },
+ "assets/chopbetter/mascot-right.png": {
+  "src": "/media/assets/chopbetter/mascot-right.webp",
+  "width": 565,
+  "height": 675
+ },
+ "assets/collage/gym.jpg": {
+  "src": "/media/assets/collage/gym.webp",
+  "width": 1000,
+  "height": 1250
+ },
+ "assets/collage/photo-cebu.jpg": {
+  "src": "/media/assets/collage/photo-cebu.webp",
+  "width": 1000,
+  "height": 1250
+ },
+ "assets/collage/photo-road.jpg": {
+  "src": "/media/assets/collage/photo-road.webp",
+  "width": 1000,
+  "height": 1250
+ },
+ "assets/collage/photo-sunset.jpg": {
+  "src": "/media/assets/collage/photo-sunset.webp",
+  "width": 1000,
+  "height": 1250
+ },
+ "assets/collage/photo-wheel.jpg": {
+  "src": "/media/assets/collage/photo-wheel.webp",
+  "width": 1000,
+  "height": 1250
+ },
+ "assets/collage/pin.png": {
+  "src": "/media/assets/collage/pin.webp",
+  "width": 320,
+  "height": 320
+ },
+ "assets/collage/portrait.jpg": {
+  "src": "/media/assets/collage/portrait.webp",
+  "width": 754,
+  "height": 982
+ },
+ "assets/home/clients/bicord-game.png": {
+  "src": "/media/assets/home/clients/bicord-game.webp",
+  "width": 150,
+  "height": 183
+ },
+ "assets/home/clients/breej.png": {
+  "src": "/media/assets/home/clients/breej.webp",
+  "width": 964,
+  "height": 930
+ },
+ "assets/home/clients/diggy-tribe.png": {
+  "src": "/media/assets/home/clients/diggy-tribe.webp",
+  "width": 696,
+  "height": 402
+ },
+ "assets/home/clients/maketmasta.png": {
+  "src": "/media/assets/home/clients/maketmasta.webp",
+  "width": 964,
+  "height": 930
+ },
+ "assets/home/clients/nitro-finance.png": {
+  "src": "/media/assets/home/clients/nitro-finance.webp",
+  "width": 1825,
+  "height": 1590
+ },
+ "assets/home/clients/nouvells.png": {
+  "src": "/media/assets/home/clients/nouvells.webp",
+  "width": 200,
+  "height": 200
+ },
+ "assets/home/clients/obverse.png": {
+  "src": "/media/assets/home/clients/obverse.webp",
+  "width": 1521,
+  "height": 1537
+ },
+ "assets/home/clients/plot-twist-dot-fun.png": {
+  "src": "/media/assets/home/clients/plot-twist-dot-fun.webp",
+  "width": 1042,
+  "height": 1255
+ },
+ "assets/home/clients/pointecpay.png": {
+  "src": "/media/assets/home/clients/pointecpay.webp",
+  "width": 957,
+  "height": 1131
+ },
+ "assets/home/clients/posthub.png": {
+  "src": "/media/assets/home/clients/posthub.webp",
+  "width": 840,
+  "height": 662
+ },
+ "assets/home/clients/qooqii.jpg": {
+  "src": "/media/assets/home/clients/qooqii.webp",
+  "width": 2000,
+  "height": 2000
+ },
+ "assets/home/clients/reach.png": {
+  "src": "/media/assets/home/clients/reach.webp",
+  "width": 1127,
+  "height": 1163
+ },
+ "assets/home/clients/renamarket.png": {
+  "src": "/media/assets/home/clients/renamarket.webp",
+  "width": 200,
+  "height": 200
+ },
+ "assets/home/clients/speedy.png": {
+  "src": "/media/assets/home/clients/speedy.webp",
+  "width": 1536,
+  "height": 1536
+ },
+ "assets/home/clients/toker-media.png": {
+  "src": "/media/assets/home/clients/toker-media.webp",
+  "width": 920,
+  "height": 920
+ },
+ "assets/home/clients/upskill-africa.png": {
+  "src": "/media/assets/home/clients/upskill-africa.webp",
+  "width": 2000,
+  "height": 2000
+ },
+ "assets/home/playground/change-avatar-sheet.png": {
+  "src": "/media/assets/home/playground/change-avatar-sheet.webp",
+  "width": 2000,
+  "height": 1500
+ },
+ "assets/home/playground/game-ui-screens.png": {
+  "src": "/media/assets/home/playground/game-ui-screens.webp",
+  "width": 2000,
+  "height": 1339
+ },
+ "assets/home/playground/hospital-dashboard-cards.png": {
+  "src": "/media/assets/home/playground/hospital-dashboard-cards.webp",
+  "width": 2000,
+  "height": 2116
+ },
+ "assets/home/playground/mountain-trail-illustration.png": {
+  "src": "/media/assets/home/playground/mountain-trail-illustration.webp",
+  "width": 2000,
+  "height": 1091
+ },
+ "assets/home/playground/onboarding-get-started.png": {
+  "src": "/media/assets/home/playground/onboarding-get-started.webp",
+  "width": 2000,
+  "height": 1503
+ },
+ "assets/home/profile-photo.png": {
+  "src": "/media/assets/home/profile-photo.webp",
+  "width": 754,
+  "height": 982
+ },
+ "assets/maketmasta/01-add-new-product.png": {
+  "src": "/media/assets/maketmasta/01-add-new-product.webp",
+  "width": 1915,
+  "height": 925
+ },
+ "assets/maketmasta/02-order-management.png": {
+  "src": "/media/assets/maketmasta/02-order-management.webp",
+  "width": 3200,
+  "height": 2636
+ },
+ "assets/maketmasta/03-product-management.png": {
+  "src": "/media/assets/maketmasta/03-product-management.webp",
+  "width": 3200,
+  "height": 2636
+ },
+ "assets/maketmasta/04-add-vendor.png": {
+  "src": "/media/assets/maketmasta/04-add-vendor.webp",
+  "width": 3200,
+  "height": 2636
+ },
+ "assets/maketmasta/05-analytics-reports.png": {
+  "src": "/media/assets/maketmasta/05-analytics-reports.webp",
+  "width": 3200,
+  "height": 2636
+ },
+ "assets/maketmasta/06-wallet-payouts.png": {
+  "src": "/media/assets/maketmasta/06-wallet-payouts.webp",
+  "width": 3200,
+  "height": 2466
+ },
+ "assets/maketmasta/07-add-product-variants.png": {
+  "src": "/media/assets/maketmasta/07-add-product-variants.webp",
+  "width": 3200,
+  "height": 2484
+ },
+ "assets/maketmasta/08-mobile-discovery.png": {
+  "src": "/media/assets/maketmasta/08-mobile-discovery.webp",
+  "width": 3200,
+  "height": 2267
+ },
+ "assets/maketmasta/09-mobile-product-checkout.png": {
+  "src": "/media/assets/maketmasta/09-mobile-product-checkout.webp",
+  "width": 3200,
+  "height": 2267
+ },
+ "assets/maketmasta/10-mobile-payment-tracking.png": {
+  "src": "/media/assets/maketmasta/10-mobile-payment-tracking.webp",
+  "width": 3200,
+  "height": 2267
+ },
+ "assets/maketmasta/cover.jpg": {
+  "src": "/media/assets/maketmasta/cover.webp",
+  "width": 1920,
+  "height": 1440
+ },
+ "assets/maketmasta/logo/cart.png": {
+  "src": "/media/assets/maketmasta/logo/cart.webp",
+  "width": 462,
+  "height": 215
+ },
+ "assets/maketmasta/logo/item-1.png": {
+  "src": "/media/assets/maketmasta/logo/item-1.webp",
+  "width": 101,
+  "height": 102
+ },
+ "assets/maketmasta/logo/item-2.png": {
+  "src": "/media/assets/maketmasta/logo/item-2.webp",
+  "width": 70,
+  "height": 70
+ },
+ "assets/maketmasta/logo/item-3.png": {
+  "src": "/media/assets/maketmasta/logo/item-3.webp",
+  "width": 188,
+  "height": 189
+ },
+ "assets/maketmasta/logo/item-4.png": {
+  "src": "/media/assets/maketmasta/logo/item-4.webp",
+  "width": 142,
+  "height": 142
+ },
+ "assets/maketmasta/logo/item-5.png": {
+  "src": "/media/assets/maketmasta/logo/item-5.webp",
+  "width": 92,
+  "height": 92
+ },
+ "assets/maketmasta/logo/item-6.png": {
+  "src": "/media/assets/maketmasta/logo/item-6.webp",
+  "width": 87,
+  "height": 88
+ },
+ "assets/maketmasta/logo/item-7.png": {
+  "src": "/media/assets/maketmasta/logo/item-7.webp",
+  "width": 65,
+  "height": 76
+ },
+ "assets/maketmasta/logo/wheel-1.png": {
+  "src": "/media/assets/maketmasta/logo/wheel-1.webp",
+  "width": 109,
+  "height": 109
+ },
+ "assets/maketmasta/logo/wheel-2.png": {
+  "src": "/media/assets/maketmasta/logo/wheel-2.webp",
+  "width": 108,
+  "height": 109
+ },
+ "assets/playground/ravo-ui.png": {
+  "src": "/media/assets/playground/ravo-ui.webp",
+  "width": 1440,
+  "height": 960
+ },
+ "assets/playground/saas-dashboard-ui-kit.webp": {
+  "src": "/media/assets/playground/saas-dashboard-ui-kit.webp",
+  "width": 2000,
+  "height": 1250
+ },
+ "assets/playground/testimonial-carousel.png": {
+  "src": "/media/assets/playground/testimonial-carousel.webp",
+  "width": 1600,
+  "height": 882
+ },
+ "assets/playground/ux-audit-ai.webp": {
+  "src": "/media/assets/playground/ux-audit-ai.webp",
+  "width": 2000,
+  "height": 1125
+ },
+ "assets/posthub/02-overview-first-run.png": {
+  "src": "/media/assets/posthub/02-overview-first-run.webp",
+  "width": 2000,
+  "height": 1635
+ },
+ "assets/posthub/03-features-section.png": {
+  "src": "/media/assets/posthub/03-features-section.webp",
+  "width": 3200,
+  "height": 2706
+ },
+ "assets/posthub/04-overview-dashboard.png": {
+  "src": "/media/assets/posthub/04-overview-dashboard.webp",
+  "width": 3200,
+  "height": 2992
+ },
+ "assets/posthub/05-journal-new-entry.png": {
+  "src": "/media/assets/posthub/05-journal-new-entry.webp",
+  "width": 3200,
+  "height": 2353
+ },
+ "assets/posthub/06-journal-entries.png": {
+  "src": "/media/assets/posthub/06-journal-entries.webp",
+  "width": 3200,
+  "height": 2353
+ },
+ "assets/posthub/07-edit-post-x.png": {
+  "src": "/media/assets/posthub/07-edit-post-x.webp",
+  "width": 3200,
+  "height": 2684
+ },
+ "assets/posthub/08-edit-post-instagram.png": {
+  "src": "/media/assets/posthub/08-edit-post-instagram.webp",
+  "width": 3200,
+  "height": 2684
+ },
+ "assets/posthub/09-scheduler.png": {
+  "src": "/media/assets/posthub/09-scheduler.webp",
+  "width": 3200,
+  "height": 2948
+ },
+ "assets/posthub/10-analytics.png": {
+  "src": "/media/assets/posthub/10-analytics.webp",
+  "width": 3200,
+  "height": 3151
+ },
+ "assets/posthub/11-templates.png": {
+  "src": "/media/assets/posthub/11-templates.webp",
+  "width": 3200,
+  "height": 2948
+ },
+ "assets/posthub/cover.png": {
+  "src": "/media/assets/posthub/cover.webp",
+  "width": 3200,
+  "height": 2400
+ },
+ "assets/shared/pixel-avatar-favicon.png": {
+  "src": "/media/assets/shared/pixel-avatar-favicon.webp",
+  "width": 1923,
+  "height": 1923
+ },
+ "assets/speedy/01-onboarding.png": {
+  "src": "/media/assets/speedy/01-onboarding.webp",
+  "width": 2000,
+  "height": 1225
+ },
+ "assets/speedy/02-information-architecture.png": {
+  "src": "/media/assets/speedy/02-information-architecture.webp",
+  "width": 3200,
+  "height": 3297
+ },
+ "assets/speedy/03-design-process.png": {
+  "src": "/media/assets/speedy/03-design-process.webp",
+  "width": 3200,
+  "height": 1982
+ },
+ "assets/speedy/04-home-screen.png": {
+  "src": "/media/assets/speedy/04-home-screen.webp",
+  "width": 3200,
+  "height": 2420
+ },
+ "assets/speedy/05-restaurant-flow.png": {
+  "src": "/media/assets/speedy/05-restaurant-flow.webp",
+  "width": 3200,
+  "height": 2444
+ },
+ "assets/speedy/06-orders-tracking.png": {
+  "src": "/media/assets/speedy/06-orders-tracking.webp",
+  "width": 3200,
+  "height": 2445
+ },
+ "assets/speedy/07-pickup-supermarket-booking.png": {
+  "src": "/media/assets/speedy/07-pickup-supermarket-booking.webp",
+  "width": 3200,
+  "height": 2442
+ },
+ "assets/speedy/08-map-electronics-search.png": {
+  "src": "/media/assets/speedy/08-map-electronics-search.webp",
+  "width": 3200,
+  "height": 2442
+ },
+ "assets/speedy/09-closing-mockup.png": {
+  "src": "/media/assets/speedy/09-closing-mockup.webp",
+  "width": 3200,
+  "height": 2400
+ },
+ "assets/speedy/cards/car-hire.png": {
+  "src": "/media/assets/speedy/cards/car-hire.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/electronics.png": {
+  "src": "/media/assets/speedy/cards/electronics.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/hotel.png": {
+  "src": "/media/assets/speedy/cards/hotel.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/pharmacy.png": {
+  "src": "/media/assets/speedy/cards/pharmacy.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/pickup.png": {
+  "src": "/media/assets/speedy/cards/pickup.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/restaurants.png": {
+  "src": "/media/assets/speedy/cards/restaurants.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/supermarkets.png": {
+  "src": "/media/assets/speedy/cards/supermarkets.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cards/tickets.png": {
+  "src": "/media/assets/speedy/cards/tickets.webp",
+  "width": 353,
+  "height": 269
+ },
+ "assets/speedy/cover.png": {
+  "src": "/media/assets/speedy/cover.webp",
+  "width": 3200,
+  "height": 2400
+ },
+ "assets/speedy/home-tile.webp": {
+  "src": "/media/assets/speedy/home-tile.webp",
+  "width": 2000,
+  "height": 1500
+ },
+ "assets/speedy/icons/car-hire.png": {
+  "src": "/media/assets/speedy/icons/car-hire.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/electronics.png": {
+  "src": "/media/assets/speedy/icons/electronics.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/hotel.png": {
+  "src": "/media/assets/speedy/icons/hotel.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/pharmacy.png": {
+  "src": "/media/assets/speedy/icons/pharmacy.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/pickup.png": {
+  "src": "/media/assets/speedy/icons/pickup.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/restaurants.png": {
+  "src": "/media/assets/speedy/icons/restaurants.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/supermarkets.png": {
+  "src": "/media/assets/speedy/icons/supermarkets.webp",
+  "width": 231,
+  "height": 168
+ },
+ "assets/speedy/icons/tickets.png": {
+  "src": "/media/assets/speedy/icons/tickets.webp",
+  "width": 231,
+  "height": 168
+ },
+ "gallery/ai-defi-dashboard.png": {
+  "src": "/media/gallery/ai-defi-dashboard.webp",
+  "width": 3000,
+  "height": 2250
+ },
+ "gallery/bento-grid-layout-templates.webp": {
+  "src": "/media/gallery/bento-grid-layout-templates.webp",
+  "width": 1600,
+  "height": 711
+ },
+ "gallery/bloome-farm-map.png": {
+  "src": "/media/gallery/bloome-farm-map.webp",
+  "width": 3000,
+  "height": 1385
+ },
+ "gallery/bloome-start-screen.png": {
+  "src": "/media/gallery/bloome-start-screen.webp",
+  "width": 3000,
+  "height": 1385
+ },
+ "gallery/change-avatar-sheet.png": {
+  "src": "/media/gallery/change-avatar-sheet.webp",
+  "width": 3000,
+  "height": 2700
+ },
+ "gallery/crypto-icon-set.png": {
+  "src": "/media/gallery/crypto-icon-set.webp",
+  "width": 3000,
+  "height": 2109
+ },
+ "gallery/delivery-icon-set.png": {
+  "src": "/media/gallery/delivery-icon-set.webp",
+  "width": 3000,
+  "height": 2109
+ },
+ "gallery/ecommerce-foldable-product.png": {
+  "src": "/media/gallery/ecommerce-foldable-product.webp",
+  "width": 1790,
+  "height": 2440
+ },
+ "gallery/ecommerce-product-tablet.png": {
+  "src": "/media/gallery/ecommerce-product-tablet.webp",
+  "width": 2820,
+  "height": 2050
+ },
+ "gallery/face-shapes.png": {
+  "src": "/media/gallery/face-shapes.webp",
+  "width": 3000,
+  "height": 1547
+ },
+ "gallery/game-buttons.png": {
+  "src": "/media/gallery/game-buttons.webp",
+  "width": 1200,
+  "height": 490
+ },
+ "gallery/game-level-panel.png": {
+  "src": "/media/gallery/game-level-panel.webp",
+  "width": 800,
+  "height": 840
+ },
+ "gallery/game-settings-panel.png": {
+  "src": "/media/gallery/game-settings-panel.webp",
+  "width": 2278,
+  "height": 2111
+ },
+ "gallery/guess-the-animal-screens.png": {
+  "src": "/media/gallery/guess-the-animal-screens.webp",
+  "width": 3000,
+  "height": 3000
+ },
+ "gallery/healthcare-team-illustration.png": {
+  "src": "/media/gallery/healthcare-team-illustration.webp",
+  "width": 3000,
+  "height": 1995
+ },
+ "gallery/hospital-dashboard-cards.png": {
+  "src": "/media/gallery/hospital-dashboard-cards.webp",
+  "width": 1554,
+  "height": 1770
+ },
+ "gallery/isometric-building.png": {
+  "src": "/media/gallery/isometric-building.webp",
+  "width": 3200,
+  "height": 3593
+ },
+ "gallery/meridian-hero.png": {
+  "src": "/media/gallery/meridian-hero.webp",
+  "width": 3000,
+  "height": 2133
+ },
+ "gallery/mountain-trail-illustration.png": {
+  "src": "/media/gallery/mountain-trail-illustration.webp",
+  "width": 3000,
+  "height": 1636
+ },
+ "gallery/nitro-analytics.png": {
+  "src": "/media/gallery/nitro-analytics.webp",
+  "width": 3000,
+  "height": 3319
+ },
+ "gallery/ovidia-landing-page.png": {
+  "src": "/media/gallery/ovidia-landing-page.webp",
+  "width": 2880,
+  "height": 1960
+ },
+ "gallery/ovidia-sign-up.png": {
+  "src": "/media/gallery/ovidia-sign-up.webp",
+  "width": 2880,
+  "height": 1800
+ },
+ "gallery/ovidia-style-section.png": {
+  "src": "/media/gallery/ovidia-style-section.webp",
+  "width": 3000,
+  "height": 1238
+ },
+ "gallery/reworn-illustration-square.png": {
+  "src": "/media/gallery/reworn-illustration-square.webp",
+  "width": 1500,
+  "height": 1500
+ },
+ "gallery/reworn-onboarding-grid.png": {
+  "src": "/media/gallery/reworn-onboarding-grid.webp",
+  "width": 1784,
+  "height": 3600
+ },
+ "gallery/reworn-onboarding-row.png": {
+  "src": "/media/gallery/reworn-onboarding-row.webp",
+  "width": 3200,
+  "height": 1600
+ },
+ "gallery/reworn-scans.png": {
+  "src": "/media/gallery/reworn-scans.webp",
+  "width": 3200,
+  "height": 1600
+ },
+ "gallery/smart-ai-setup-options.png": {
+  "src": "/media/gallery/smart-ai-setup-options.webp",
+  "width": 2490,
+  "height": 1260
+ },
+ "gallery/smart-ai-workspace-setup.png": {
+  "src": "/media/gallery/smart-ai-workspace-setup.webp",
+  "width": 3000,
+  "height": 2197
+ },
+ "gallery/token-wallet-modals.png": {
+  "src": "/media/gallery/token-wallet-modals.webp",
+  "width": 3200,
+  "height": 1449
+ },
+ "gallery/xpress-checkout.png": {
+  "src": "/media/gallery/xpress-checkout.webp",
+  "width": 3000,
+  "height": 2005
+ }
+}

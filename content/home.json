@@ -1,0 +1,260 @@
+{
+  "sections": [
+    {
+      "id": "welcome",
+      "status": "approved 1 December 2026",
+      "paragraphs": [
+        [
+          "Hey, I’m Amaka, a designer and engineer. I like taking an idea that’s still messy in my head, designing it properly, then building it until it actually works. 4 years in, I still get excited when something I made just makes sense to someone."
+        ],
+        [
+          "Design is the part I can talk about all day, but I also want to understand how it gets built and what makes people trust it. Honestly, I’m curious about too many things. ",
+          {
+            "text": "Have a look around",
+            "href": "#work"
+          },
+          "."
+        ]
+      ],
+      "previous": [
+        [
+          "Hey, I’m Chiamaka. I design products and I’ve started building them too, like ",
+          {
+            "text": "ChopBetter",
+            "href": "/projects/chopbetter"
+          },
+          " and a ",
+          {
+            "text": "Figma plugin",
+            "href": "/playground"
+          },
+          ". For 4 years I’ve been turning fintech, marketplace and AI ideas into web and mobile products that are polished, accessible and genuinely useful."
+        ],
+        [
+          "I love learning, the kind that starts with a question, pulls you down a rabbit hole and ends with you building something you never planned to. When I’m not designing, I’m chasing the perfect shot, playing ",
+          {
+            "text": "chess",
+            "href": "https://www.chess.com/"
+          },
+          " or writing for the women of ",
+          {
+            "text": "She Flourishes",
+            "href": "https://www.tiktok.com/@she.flourishes"
+          },
+          ". Move things around, then ",
+          {
+            "text": "see what I’ve made",
+            "href": "#work"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "intro",
+      "name": "Chiamaka Emmanuel",
+      "role": "Product Designer",
+      "photo": "assets/home/profile-photo.png",
+      "body": "Hey, I’m Chiamaka, a Product Designer with 4 years of experience designing thoughtful digital experiences across web and mobile. I spend most of my time crafting polished, user-centered interfaces, with a strong focus on creating polished, intuitive interfaces that balance usability, accessibility, motion, and strong visual storytelling. I’m passionate about building products that not only look great, but genuinely useful for the people using them.",
+      "phoneVersionBody_outdated": "Hey, I’m Chiamaka a Product Designer with 3+ years of experience designing thoughtful digital experiences across web and mobile. I spend most of my time crafting polished, user-centered interfaces, with a strong focus on accessibility, interaction design, and web animations. I’m passionate about building products that not only look great, but feel intuitive and genuinely useful for the people using them.",
+      "actions": [
+        {
+          "label": "Let's Talk",
+          "href": "https://cal.com/chiamaka-emmanuel"
+        },
+        {
+          "label": "Download Resume",
+          "href": "https://drive.google.com/file/d/1b0zsM9vH5evVgEHx4s1qhTxM9ObaHmkp/view"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "heading": "SELECTED WORK",
+      "items": [
+        {
+          "slug": "posthub",
+          "title": "PostHub",
+          "summary": "AI-powered social media management, simplified.",
+          "cover": "assets/posthub/cover.png",
+          "cta": "View"
+        },
+        {
+          "slug": "maketmasta",
+          "title": "Maketmasta",
+          "summary": "Multi-vendor commerce platform for modern businesses.",
+          "cover": "assets/maketmasta/cover.jpg",
+          "cta": "View"
+        },
+        {
+          "slug": "chopbetter",
+          "title": "ChopBetter",
+          "summary": "Building smarter meal planning and food budgeting with AI",
+          "cover": "assets/chopbetter/cover.png",
+          "cta": "View"
+        },
+        {
+          "slug": "speedy",
+          "title": "Speedy",
+          "summary": "Making everyday services faster and easier.",
+          "cover": "assets/speedy/cover.png",
+          "cta": "View"
+        }
+      ],
+      "more": {
+        "label": "Visit Dribbble",
+        "href": "https://dribbble.com/amaka_ux"
+      }
+    },
+    {
+      "id": "playground",
+      "heading": "Gallery",
+      "images": [
+        "assets/home/playground/mountain-trail-illustration.png",
+        "assets/home/playground/hospital-dashboard-cards.png",
+        "assets/home/playground/change-avatar-sheet.png",
+        "assets/home/playground/onboarding-get-started.png",
+        "assets/home/playground/game-ui-screens.png"
+      ],
+      "note": "hospital-dashboard-cards appears twice on the live site; saved once"
+    },
+    {
+      "id": "clients",
+      "heading": "Brands",
+      "subheading": "I’ve designed for these brands and more",
+      "items": [
+        {
+          "name": "Nouvells",
+          "logo": "assets/home/clients/nouvells.png"
+        },
+        {
+          "name": "PostHub",
+          "logo": "assets/home/clients/posthub.png"
+        },
+        {
+          "name": "Speedy",
+          "logo": "assets/home/clients/speedy.png"
+        },
+        {
+          "name": "Diggy Tribe",
+          "logo": "assets/home/clients/diggy-tribe.png"
+        },
+        {
+          "name": "Pointecpay",
+          "logo": "assets/home/clients/pointecpay.png"
+        },
+        {
+          "name": "Nitro Finance",
+          "logo": "assets/home/clients/nitro-finance.png"
+        },
+        {
+          "name": "Plot Twist dot Fun",
+          "logo": "assets/home/clients/plot-twist-dot-fun.png"
+        },
+        {
+          "name": "Toker Media",
+          "logo": "assets/home/clients/toker-media.png"
+        },
+        {
+          "name": "Reach",
+          "logo": "assets/home/clients/reach.png"
+        },
+        {
+          "name": "Maketmasta",
+          "logo": "assets/home/clients/maketmasta.png"
+        },
+        {
+          "name": "Renamarket",
+          "logo": "assets/home/clients/renamarket.png"
+        },
+        {
+          "name": "obverse",
+          "logo": "assets/home/clients/obverse.png"
+        },
+        {
+          "name": "breej",
+          "logo": "assets/home/clients/breej.png"
+        },
+        {
+          "name": "Upskill Africa",
+          "logo": "assets/home/clients/upskill-africa.png"
+        },
+        {
+          "name": "Bicord Game",
+          "logo": "assets/home/clients/bicord-game.png"
+        },
+        {
+          "name": "QooQii",
+          "logo": "assets/home/clients/qooqii.jpg"
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "heading": "STACK",
+      "subheading": "Some of my favourite tools",
+      "tools": [
+        {
+          "name": "Figma",
+          "href": "https://figma.com/"
+        },
+        {
+          "name": "Claude",
+          "href": "https://claude.ai/"
+        },
+        {
+          "name": "Jitter",
+          "href": "https://jitter.video/"
+        },
+        {
+          "name": "Framer",
+          "href": "https://www.framer.com/"
+        },
+        {
+          "name": "ChatGPT",
+          "href": "https://openai.com/"
+        },
+        {
+          "name": "Midjourney",
+          "href": "https://www.midjourney.com/"
+        },
+        {
+          "name": "Cursor",
+          "href": "https://www.cursor.com/"
+        },
+        {
+          "name": "GitHub",
+          "href": "https://github.com/"
+        },
+        {
+          "name": "ProtoPie",
+          "href": "http://protopie.io/"
+        },
+        {
+          "name": "Linear",
+          "href": "https://linear.app/"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "heading": "CONTACT",
+      "body": "You can contact me using the form or via the links below.",
+      "form": {
+        "fields": [
+          "Name",
+          "Email",
+          "Message"
+        ],
+        "submit": "Send message",
+        "deliverTo": "emmanuelgoodness516@gmail.com"
+      },
+      "links": [
+        "email",
+        "x",
+        "linkedin",
+        "dribbble"
+      ]
+    }
+  ]
+}

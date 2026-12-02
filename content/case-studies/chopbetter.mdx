@@ -1,0 +1,89 @@
+---
+slug: chopbetter
+order: 3
+title: "ChopBetter"
+summary: "Smarter meal planning and food budgeting with AI, built around Nigerian food. You share your household, budget and what you can’t eat, and it builds a day-by-day meal plan with a shopping list priced from real market data."
+role: "Product Design & Engineering"
+date: "Oct 7, 2026"
+cover: "../assets/chopbetter/cover.png"
+links:
+  - label: "View Live website"
+    href: "https://chopbetter.ng"
+next: speedy
+---
+
+<Video src="/video/chopbetter-demo.mp4" label="ChopBetter landing page demo" />
+
+This is an early preview of the UI and is currently under active development.
+
+### The problem, and why it was personal
+
+This started as my own problem before it was anyone else's. Every week was the same cycle, staring at the fridge trying to figure out what to cook, going to the market with no real plan, picking up random things, forgetting half of what was actually needed, and still somehow ending up without a complete meal. Nothing dramatic about it, just a quiet, repeating drain on a decision that shouldn't have taken that much energy every single day.
+
+![A chat asking for a two week Nigerian meal plan and the plan that came back](../assets/chopbetter/02-chat-meal-plan-request.png)
+
+Once I started paying attention, it was clear this wasn't just me.
+
+![Posts from people saying they are tired of deciding what to eat](../assets/chopbetter/03-people-tired-of-deciding.png)
+
+The pattern was the same everywhere: people cooking for themselves or a household, trying to keep to a budget, with no tool that actually connected "what we'll eat" to "what it'll cost" because every meal planning app that existed was built around a different food culture and a different currency. None of them knew what egusi, garri, ogbono or pounded yam were, let alone what a week of them cost, and food prices in Nigeria move often and move fast enough that a static recipe list was never going to be useful on its own.
+
+On top of that, most of these apps treat dietary restrictions as a nice-to-have filter rather than a rule. That's a real problem a plan that quietly ignores an allergy isn't a bug, it's a hazard. And a plan priced at half of reality breaks a person's trust in the product the first time they actually go shopping.
+
+That combination a personal frustration that turned out to be a shared one, and a gap nothing on the market actually closed is why ChopBetter exists.
+
+![ChopBetter setup step asking for the main goal and household size](../assets/chopbetter/04-setup-essentials.png)
+
+### The core rule everything was built around
+
+Before any screen was designed, I set one rule every decision had to answer to: **every plan must be true to the input.** Whether someone fills out the structured setup or just types a request into the prompt box, the plan has to exactly honour what they said budget, household size, restrictions, dislikes, cooking time, duration. Nothing gets silently dropped or approximated; if the app can't honour something, it says so on screen.
+
+A second rule sat alongside it: **no fabricated data.** Prices and nutrition had to come from real sources, or be clearly marked as estimates — a rule I had to confront head-on after an early pricing test came back visibly wrong.
+
+### What I built
+
+**Onboarding:** collects household (adults, children, and ages), foods someone can't eat, dislikes, favourites, their goal, weekday versus weekend cooking time, how often they shop, and their budget and planning period.
+
+**Plan setup:** covers start date, duration, and which meals to include — breakfast, lunch, dinner, snacks.
+
+**The meal plan view:** shows a day-by-day breakdown with swap and remove on every meal, and nutrition info shown for anyone who wants it.
+
+**The shopping list:** groups ingredients by shopping trip and by aisle, with quantities in real units, price estimates per item and in total, and the ability to tick items off.
+
+**The prompt box:** lets someone skip the structured flow entirely and just type what they want and get a matching plan.
+
+![ChopBetter setup step for allergies, dislikes and favourite foods](../assets/chopbetter/05-setup-food-preferences.png)
+
+![ChopBetter step for choosing plan length, meals and start date](../assets/chopbetter/06-setup-meal-plan.png)
+
+![ChopBetter seven day meal plan with estimated cost](../assets/chopbetter/07-meal-plan-view.png)
+
+### The generator rules, not a language model
+
+ChopBetter's plan builder isn't an AI model, it's a deterministic, rule-based engine, deliberately so: a plan has to be exactly true to the input and must never invent something unsafe for an allergy, and rules are testable in a way raw model output isn't.
+
+About 146 Nigerian recipes sit behind it, each defined only by its ingredient list, calories, cost, and allergen tags are all computed from those ingredients rather than entered separately, so what's on screen can never disagree with what's actually in the dish.
+
+![ChopBetter prompt box asking What are we cooking](../assets/chopbetter/08-prompt-box.png)
+
+### Making the data trustworthy
+
+An early test a week of meals for a household of two came back with prices nowhere close to real Nigerian market rates. So I rebuilt the entire ingredient price table, around 100 ingredients, from published sources: the NBS Selected Food Prices Watch, Current Affairs Nigeria's price list, Awajis, Supermart.ng, and Jiji/Jumia listings.
+
+Converting every price to a consistent per-gram, per-millilitre, or per-piece basis surfaced unit mistakes I hadn't caught a misread bottle size, fufu priced by dry weight when recipes use cooked weight. Each price is now tagged by how well it's sourced, and the app's own language changed to match: prices are "estimated," never stated as fact. The same test that caught the original error now returns a believable figure instead of a guess dressed up as one.
+
+### Design, and the bugs only a real phone would show
+
+The product runs on a token-based design system, colour, radius, type, spacing applied consistently throughout. Several of the sharpest bugs only showed up on an actual iPhone: sticky headers breaking inside `overflow-x: hidden` (fixed with `overflow-x: clip`), input fields under 16px causing iOS Safari to zoom on focus, and `overflow: hidden` failing to lock scroll on iOS at all. Accessibility basics, real buttons and labels, alert roles, readable contrast, reduced-motion-safe transitions  ran throughout.
+
+### Learnings
+
+Trust is the product, not a feature of it one wrong price was enough to undermine everything else the app did well, and the fix was a process (sourcing, tagging, auditing), not just a correction.
+
+Testing on a real phone finds problems desktop testing can't. The real bugs hide in the data details units, naming, rounding that looks fine until checked against reality. Say what you can't do, rather than quietly faking a plan that looks right but isn't. And directing an AI coding assistant well means setting rules the output has to obey, then actually verifying that with automated tests and your own eyes on a real device, not just trust.
+
+### What's next
+
+The next phase isn't about adding more features. It's about putting this in front of real people, watching where it actually breaks or confuses, and letting that not my own assumptions decide what gets fixed first.
+
+I never set out to ship something perfect. The goal was to ship something real, learn from the gap between what I expected and what actually happened, and build the next version with more information than I had going in. That process is still running. It's meant to be.

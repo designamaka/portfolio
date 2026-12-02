@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+public/media/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.DS_Store
+.vercel
+.claude/
+prototypes/
+font-options.png
+content/archive/
