@@ -12,7 +12,7 @@ export function PlaygroundCards({ limit }: { limit?: number }) {
         const image = item.image ? picture(item.image) : null;
         return (
           <li key={item.name} className="group flex flex-col">
-            {/* the thumbnail opens the same link as "Live", which is much easier to hit on a phone */}
+            {/* on touch screens the thumbnail opens the same link as "Live", which is much easier to hit; with a mouse only the Live link opens */}
             {(() => {
               const thumb = (
                 <div className="relative aspect-[3/2] overflow-hidden rounded-lg bg-surface">
@@ -24,7 +24,7 @@ export function PlaygroundCards({ limit }: { limit?: number }) {
                 </div>
               );
               return item.live ? (
-                <a href={item.live} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="block">{thumb}</a>
+                <a href={item.live} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="block [@media(pointer:fine)]:pointer-events-none">{thumb}</a>
               ) : thumb;
             })()}
             <h3 className="mt-3 text-sm font-medium text-fg">{item.name}</h3>
