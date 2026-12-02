@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { motion, useDragControls, useMotionValue, useReducedMotion, useSpring } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 import { ChessPrint } from "./ChessPrint";
 
@@ -135,6 +135,33 @@ type ItemProps = { p: Piece; z: number; delay: number; fine: boolean; board: Rea
 function Item({ p, z, delay, fine, board, raise }: ItemProps) {
   const dragged = useRef(false);
   const calm = useReducedMotion();
+  // on a phone a piece is picked up by pressing and holding it, so scrolling past it still works
+  const controls = useDragControls();
+  const node = useRef<HTMLDivElement>(null);
+  const hold = useRef<{ timer?: number; x: number; y: number; on: boolean }>({ x: 0, y: 0, on: false });
+  const [lifted, setLifted] = useState(false);
+  useEffect(() => {
+    const el = node.current; if (!el) return;
+    // once a piece is held, the finger moves the piece and the page stays still
+    const stop = (e: TouchEvent) => { if (hold.current.on && e.cancelable) e.preventDefault(); };
+    el.addEventListener("touchmove", stop, { passive: false });
+    return () => el.removeEventListener("touchmove", stop);
+  }, []);
+  const clearHold = () => { window.clearTimeout(hold.current.timer); hold.current.on = false; setLifted(false); };
+  const press = (e: React.PointerEvent<HTMLDivElement>) => {
+    dragged.current = false; raise();
+    if (fine || e.pointerType !== "touch") return;
+    const h = hold.current; h.x = e.clientX; h.y = e.clientY;
+    const start = e.nativeEvent;
+    window.clearTimeout(h.timer);
+    h.timer = window.setTimeout(() => { h.on = true; dragged.current = true; setLifted(true); navigator.vibrate?.(12); controls.start(start); }, 260);
+  };
+  const wiggle = (e: React.PointerEvent<HTMLDivElement>) => {
+    // moving before the press is long enough means the person is scrolling
+    const h = hold.current;
+    if (!h.on && h.timer && Math.hypot(e.clientX - h.x, e.clientY - h.y) > 8) window.clearTimeout(h.timer);
+    tilt(e);
+  };
   // the piece tips toward the cursor, like you are holding it
   const rx = useMotionValue(0);
   const ry = useMotionValue(0);
@@ -150,10 +177,10 @@ function Item({ p, z, delay, fine, board, raise }: ItemProps) {
   const body = <Content p={p} wasDragged={() => dragged.current} />;
 
   return (
-    <motion.div drag={fine} dragConstraints={board} dragElastic={0.16} dragTransition={{ power: 0.2, timeConstant: 240 }}
-      onPointerDown={() => { dragged.current = false; raise(); }} onDragStart={() => { dragged.current = true; level(); }}
-      onPointerEnter={(e) => e.pointerType === "mouse" && raise()} onFocus={raise} onPointerMove={tilt} onPointerLeave={level}
-      initial={{ y: 26, rotate: p.rotate ?? 0 }} animate={{ y: 0, rotate: p.rotate ?? 0 }}
+    <motion.div ref={node} drag dragListener={fine} dragControls={controls} dragConstraints={board} dragElastic={0.16} dragTransition={{ power: 0.2, timeConstant: 240 }}
+      onPointerDown={press} onPointerUp={clearHold} onPointerCancel={clearHold} onDragStart={() => { dragged.current = true; level(); }} onDragEnd={clearHold}
+      onPointerEnter={(e) => e.pointerType === "mouse" && raise()} onFocus={raise} onPointerMove={wiggle} onPointerLeave={level}
+      initial={{ y: 26, rotate: p.rotate ?? 0 }} animate={{ y: 0, rotate: p.rotate ?? 0, scale: lifted ? 1.1 : 1 }}
       transition={{ type: "spring", stiffness: 160, damping: 15, delay }}
       whileHover={{ scale: 1.1, rotate: 0, y: -8, transition: { type: "spring", stiffness: 320, damping: 17 } }}
       whileDrag={{ scale: 1.12, rotate: 0 }}
@@ -161,8 +188,8 @@ function Item({ p, z, delay, fine, board, raise }: ItemProps) {
       className={`piece group absolute top-[var(--sy)] left-[var(--sx)] w-[var(--sw)] sm:top-[var(--y)] sm:left-[var(--x)] sm:w-[var(--w)] ${p.small ? "" : "max-sm:hidden"} ${fine ? "cursor-grab active:cursor-grabbing" : ""}`}>
       <motion.div style={{ rotateX: srx, rotateY: sry, transformPerspective: 700 }}>
         {"href" in p ? (
-          <a href={p.href} target="_blank" rel="noopener noreferrer" draggable={false} className="block" aria-label={labels(p)}
-            onClick={(e) => { if (dragged.current) e.preventDefault(); }}>
+          <a href={p.href} target="_blank" rel="noopener noreferrer" draggable={false} className="block [-webkit-touch-callout:none]" aria-label={labels(p)}
+            onClick={(e) => { if (dragged.current) e.preventDefault(); }} onContextMenu={(e) => { if (!fine) e.preventDefault(); }}>
             {body}
           </a>
         ) : body}

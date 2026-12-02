@@ -18,7 +18,7 @@ export function MobileMenu({ items }: { items: { href: string; match: string; la
       </button>
       <dialog ref={dialog} aria-label="Menu" className="menu">
         <div className="flex h-full flex-col px-4 py-4">
-          <button type="button" onClick={close} className="flex cursor-pointer items-center gap-2 self-start py-1 font-mono text-sm font-semibold text-fg">
+          <button type="button" onClick={close} style={{ outline: "none" }} className="flex cursor-pointer items-center gap-2 self-start py-1 font-mono text-sm font-semibold text-fg focus-visible:underline focus-visible:underline-offset-4">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
             Close
           </button>
