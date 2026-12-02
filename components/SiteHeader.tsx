@@ -52,7 +52,7 @@ export function SiteHeader({ links }: { links: { x: string; linkedin: string; dr
               const active = path.startsWith(item.match);
               return (
                 <Link key={item.label} href={item.href} aria-current={active ? "page" : undefined}
-                  className={`label py-1 ${active ? "!text-fg underline underline-offset-8" : "hover:text-fg"}`}>
+                  className={`label -my-1 py-2 ${active ? "!text-fg underline underline-offset-8" : "hover:text-fg"}`}>
                   {item.label}
                 </Link>
               );

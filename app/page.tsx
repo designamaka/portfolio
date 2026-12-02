@@ -59,12 +59,12 @@ export default function Home() {
       </Shell>
 
       <Shell id="playground" title="Playground" intro="Things I've shipped, designed and found helpful."
-        aside={<Link href="/playground" className="link text-sm">See the playground</Link>}>
+        aside={<Link href="/playground" className="link -my-2.5 inline-block py-2.5 text-sm">See the playground</Link>}>
         <PlaygroundCards limit={3} />
       </Shell>
 
       <Shell id="designs" title="Gallery" intro="Screens, components and illustrations I've made along the way."
-        aside={<Link href="/gallery" className="link text-sm">View More</Link>}>
+        aside={<Link href="/gallery" className="link -my-2.5 inline-block py-2.5 text-sm">View More</Link>}>
         <DesignShowcase designs={all} />
       </Shell>
 
