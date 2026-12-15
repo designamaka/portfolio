@@ -168,11 +168,12 @@ export function ShootingGame() {
       if (b && after) { b.style.pointerEvents = "none"; window.clearTimeout(enableTimer); enableTimer = window.setTimeout(() => { b.style.pointerEvents = ""; }, 700); }
     };
 
-    const spawn = () => {
-      const dir: 1 | -1 = Math.random() < 0.5 ? 1 : -1;
+    // lag pushes a runner further off screen so a pack arrives one after another instead of in a clump
+    const spawn = (dirIn?: 1 | -1, lag = 0) => {
+      const dir: 1 | -1 = dirIn ?? (Math.random() < 0.5 ? 1 : -1);
       const y = H * (0.56 + Math.random() * 0.3);
       const s = lane(y) * u;
-      runners.push({ x: dir === 1 ? -40 * s : W + 40 * s, y, dir, speed: (150 + Math.random() * 90 + Math.min(t, 80) * 2.2) * s, phase: Math.random() * 6, hop: 0, hopT: 0, hopWait: 0.8 + Math.random() * 1.6, scale: s });
+      runners.push({ x: dir === 1 ? -40 * s - lag * s : W + 40 * s + lag * s, y, dir, speed: (180 + Math.random() * 100 + Math.min(t, 50) * 2.6) * s, phase: Math.random() * 6, hop: 0, hopT: 0, hopWait: 0.5 + Math.random() * 1.2, scale: s });
     };
 
     const body = (r: Runner) => ({ x: r.x, y: r.y - r.hop - 26 * r.scale });
@@ -212,7 +213,7 @@ export function ShootingGame() {
       showHud();
     };
 
-    const reset = () => { runners = []; shards = []; tracers = []; score = 0; lives = LIVES; combo = 0; t = 0; spawnIn = 0.4; };
+    const reset = () => { runners = []; shards = []; tracers = []; score = 0; lives = LIVES; combo = 0; t = 0; spawnIn = 0.2; };
     const start = () => {
       reset(); mode = "play"; el.style.touchAction = "none"; el.style.cursor = "none";
       menu.current?.setAttribute("hidden", ""); if (soundButton.current) soundButton.current.hidden = false;
@@ -240,14 +241,21 @@ export function ShootingGame() {
       marker.life -= rawDt;
 
       spawnIn -= dt;
-      if (spawnIn <= 0) { spawn(); spawnIn = Math.max(0.5, 1.35 - t * 0.012) * (0.7 + Math.random() * 0.6); }
+      if (spawnIn <= 0) {
+        // they keep coming, and the longer you last the bigger the packs: a few runners from the same side, one behind another
+        const dir: 1 | -1 = Math.random() < 0.5 ? 1 : -1;
+        const extra = Math.random() < Math.min(0.6, 0.25 + t * 0.01) ? 1 + Math.floor(Math.random() * Math.min(3, 1 + t / 15)) : 0;
+        spawn(dir);
+        for (let k = 1; k <= extra; k++) spawn(Math.random() < 0.7 ? dir : (dir === 1 ? -1 : 1), k * (55 + Math.random() * 50));
+        spawnIn = Math.max(0.55, 1.0 - t * 0.012) * (0.75 + Math.random() * 0.5);
+      }
 
       for (let i = runners.length - 1; i >= 0; i--) {
         const r = runners[i];
         r.x += r.dir * r.speed * dt; r.phase += dt * r.speed * 0.045 / r.scale;
         // some runners hop to dodge
         r.hopWait -= dt;
-        if (r.hopWait <= 0 && r.hopT === 0 && t > 6) { r.hopT = 0.0001; r.hopWait = 1 + Math.random() * 1.8; }
+        if (r.hopWait <= 0 && r.hopT === 0 && t > 5) { r.hopT = 0.0001; r.hopWait = 1 + Math.random() * 1.8; }
         if (r.hopT > 0) { r.hopT += dt * 9; if (r.hopT > Math.PI) r.hopT = 0; }
         r.hop = r.hopT > 0 ? Math.sin(r.hopT) * 34 * r.scale : 0;
         if ((r.dir === 1 && r.x > W + 50 * r.scale) || (r.dir === -1 && r.x < -50 * r.scale)) {
