@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Clients } from "@/components/Clients";
 import { BrandArt, type ArtSlug } from "@/components/BrandArt";
 import { Collage } from "@/components/Collage";
+import { FlightGate } from "@/components/FlightGate";
 import { Contact } from "@/components/Contact";
 import { DesignShowcase } from "@/components/DesignShowcase";
 import { PlaygroundCards } from "@/components/PlaygroundCards";
@@ -26,6 +27,7 @@ export default function Home() {
 
   return (
     <>
+      <FlightGate />
       {/* on larger screens the intro and the board fill the first screen exactly, under the 60px header */}
       <div className="sm:flex sm:h-[calc(100svh-60px)] sm:min-h-[600px] sm:flex-col">
         <section className="rise mx-auto max-w-[520px] px-4 pt-10 pb-8 sm:w-full sm:shrink-0 sm:pt-[clamp(24px,calc(18svh-96px),104px)] sm:pb-[clamp(24px,calc(14svh-66px),68px)]">
