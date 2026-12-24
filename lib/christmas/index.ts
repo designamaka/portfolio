@@ -272,6 +272,10 @@ export async function startChristmas(o: ChristmasOptions) {
   const door = new THREE.Vector3(), step1 = new THREE.Vector3(), step2 = new THREE.Vector3(), ahead = new THREE.Vector3(), ease = (k: number) => k * k * (3 - 2 * k);
   const goIn = (dt: number) => {
     if (trip) return;
+    if (next && gone && !open) { // leaving before the end: the snow closes in, and the house stays shut
+      if (still) return; walk += (dt * quick) / 1.05; veil.visible = true; veil.material.uniforms.uK.value = Math.max(veil.material.uniforms.uK.value, smooth(0.05, 0.85, walk)); camera.position.y += ease(Math.min(1, walk)) * 1.6; camera.position.z -= ease(Math.min(1, walk)) * 2.4; camera.updateMatrixWorld();
+      for (let i = 0; i < 26; i++) emit(camera.position.x + rand(-7, 7), camera.position.y + rand(-4, 4), camera.position.z - rand(5, 14), rand(-3, 3), rand(-1, 2), rand(5, 13), rand(0.05, 0.2), rand(0.5, 1.1), 0.9, 0.96, 1.1, 1, 0.1, 0.3); return;
+    }
     ajar = clamp(ajar + (open || gone ? dt * (gone ? 1.5 : 0.8) * quick : 0), 0, 1); cabin.open(ease(ajar), smooth(0.3, 0.85, walk));
     if (!gone || still) return; walk += (dt * quick) / 2.5; const k = ease(Math.min(1, walk)), a = (1 - k) * (1 - k), b = 2 * k * (1 - k), c = k * k;
     cabin.group.localToWorld(door.copy(cabin.way)); cabin.group.localToWorld(step1.copy(cabin.way).add(tmp.set(0.4, 1.3, 9))); cabin.group.localToWorld(step2.copy(cabin.way).add(tmp.set(0, 0.12, wide ? -0.42 : -0.2))); cabin.group.localToWorld(ahead.copy(cabin.way).add(tmp.set(0, -0.1, -3)));
@@ -366,8 +370,8 @@ export async function startChristmas(o: ChristmasOptions) {
   }
 
   return {
-    /** off to the cabin. Returns how long the walk takes, in milliseconds; a click on the way hurries it up */
-    leave() { gone = true; if (still) return 0; next?.music.out(); if (trip) { quick = 2; return UP * 1000; } root.dataset.open = "1"; sound.door(); sound.leave(); return 2850; },
+    /** off to the portfolio: straight there, or on foot through the cabin when that is how it ends. Returns how long it takes, in milliseconds; a click on the way hurries it up */
+    leave() { gone = true; if (still) return 0; next?.music.out(); if (trip) { quick = 2; return UP * 1000; } if (next && !open) { sound.whoosh(0.7); return 1300; } root.dataset.open = "1"; sound.door(); sound.leave(); return 2850; },
     get arrived() { return walk >= 1.14; },
     stop() {
       cancelAnimationFrame(raf); window.clearTimeout(wait); ro.disconnect();
